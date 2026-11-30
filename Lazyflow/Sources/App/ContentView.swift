@@ -279,7 +279,7 @@ struct ContentView: View {
     }
 
     private func sidebarRow(for tab: Tab) -> some View {
-        Label(tab.rawValue, systemImage: tab.icon)
+        Label(LocalizedStringKey(tab.rawValue), systemImage: tab.icon)
             .tag(tab)
     }
 
@@ -314,31 +314,31 @@ struct ContentView: View {
         )) {
             TodayView()
                 .tabItem {
-                    Label(Tab.today.rawValue, systemImage: Tab.today.icon)
+                    Label(LocalizedStringKey(Tab.today.rawValue), systemImage: Tab.today.icon)
                 }
                 .tag(Tab.today)
 
             CalendarView()
                 .tabItem {
-                    Label(Tab.calendar.rawValue, systemImage: Tab.calendar.icon)
+                    Label(LocalizedStringKey(Tab.calendar.rawValue), systemImage: Tab.calendar.icon)
                 }
                 .tag(Tab.calendar)
 
             UpcomingView()
                 .tabItem {
-                    Label(Tab.upcoming.rawValue, systemImage: Tab.upcoming.icon)
+                    Label(LocalizedStringKey(Tab.upcoming.rawValue), systemImage: Tab.upcoming.icon)
                 }
                 .tag(Tab.upcoming)
 
             InsightsView(navigationPath: $insightsNavigationPath)
                 .tabItem {
-                    Label(Tab.insights.rawValue, systemImage: Tab.insights.icon)
+                    Label(LocalizedStringKey(Tab.insights.rawValue), systemImage: Tab.insights.icon)
                 }
                 .tag(Tab.insights)
 
             ProfileView(navigationPath: $profileNavigationPath)
                 .tabItem {
-                    Label(Tab.me.rawValue, systemImage: Tab.me.icon)
+                    Label(LocalizedStringKey(Tab.me.rawValue), systemImage: Tab.me.icon)
                 }
                 .tag(Tab.me)
         }

@@ -43,7 +43,7 @@ struct WatchTaskRowView: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel(accessibilityDescription)
-        .accessibilityHint("Double tap to mark as \(task.isCompleted ? "incomplete" : "complete")")
+        .accessibilityHint(task.isCompleted ? String(localized: "Double tap to mark as incomplete") : String(localized: "Double tap to mark as complete"))
     }
 
     // MARK: - Accessibility
@@ -76,10 +76,10 @@ struct WatchTaskRowView: View {
 
     private var priorityName: String {
         switch task.priority {
-        case 4: return "Urgent"
-        case 3: return "High"
-        case 2: return "Medium"
-        case 1: return "Low"
+        case 4: return String(localized: "Urgent")
+        case 3: return String(localized: "High")
+        case 2: return String(localized: "Medium")
+        case 1: return String(localized: "Low")
         default: return ""
         }
     }

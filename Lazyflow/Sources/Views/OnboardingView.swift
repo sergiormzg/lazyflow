@@ -13,20 +13,20 @@ struct OnboardingView: View {
     private let pages: [OnboardingPage] = [
         OnboardingPage(
             icon: "checkmark.circle.fill",
-            title: "Welcome to Lazyflow",
-            description: "Your calendar-first task manager that helps you get things done.",
+            title: String(localized: "Welcome to Lazyflow"),
+            description: String(localized: "Your calendar-first task manager that helps you get things done."),
             accentColor: Color.Lazyflow.accent
         ),
         OnboardingPage(
             icon: "calendar.badge.clock",
-            title: "Calendar Integration",
-            description: "Seamlessly schedule tasks as time blocks on your calendar. See your tasks alongside meetings.",
+            title: String(localized: "Calendar Integration"),
+            description: String(localized: "Seamlessly schedule tasks as time blocks on your calendar. See your tasks alongside meetings."),
             accentColor: .blue
         ),
         OnboardingPage(
             icon: "sparkles",
-            title: "AI-Powered Suggestions",
-            description: "Get smart recommendations on what to do next based on your priorities and schedule.",
+            title: String(localized: "AI-Powered Suggestions"),
+            description: String(localized: "Get smart recommendations on what to do next based on your priorities and schedule."),
             accentColor: .purple
         )
     ]
@@ -89,7 +89,7 @@ struct OnboardingView: View {
                     completeOnboarding()
                 }
             } label: {
-                Text(currentPage < pages.count ? "Continue" : "Get Started")
+                Text(currentPage < pages.count ? String(localized: "Continue") : String(localized: "Get Started"))
                     .font(.headline)
                     .foregroundColor(.white)
                     .frame(maxWidth: .infinity)
@@ -217,16 +217,16 @@ private struct PermissionsPageView: View {
             VStack(spacing: 16) {
                 PermissionRow(
                     icon: "calendar",
-                    title: "Calendar Access",
-                    description: "Sync tasks with your calendar",
+                    title: String(localized: "Calendar Access"),
+                    description: String(localized: "Sync tasks with your calendar"),
                     isGranted: calendarGranted,
                     action: requestCalendarPermission
                 )
 
                 PermissionRow(
                     icon: "bell.fill",
-                    title: "Notifications",
-                    description: "Alerts for deadlines and daily briefings",
+                    title: String(localized: "Notifications"),
+                    description: String(localized: "Alerts for deadlines and daily briefings"),
                     isGranted: notificationsGranted,
                     action: requestNotificationPermission
                 )
@@ -320,8 +320,8 @@ private struct PermissionRow: View {
         .background(Color.adaptiveSurface)
         .cornerRadius(12)
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("\(title): \(description). \(isGranted ? "Granted" : "Not set up")")
-        .accessibilityHint(isGranted ? "" : "Double-tap to grant permission")
+        .accessibilityLabel("\(title): \(description). \(isGranted ? String(localized: "Granted") : String(localized: "Not set up"))")
+        .accessibilityHint(isGranted ? "" : String(localized: "Double-tap to grant permission"))
     }
 }
 

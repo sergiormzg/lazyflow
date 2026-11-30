@@ -54,7 +54,7 @@ struct SmallWidgetView: View {
                     Text("\(incompleteTodayCount)")
                         .font(.system(size: 28, weight: .bold, design: .rounded))
                         .foregroundStyle(.primary)
-                    Text(incompleteTodayCount == 1 ? "task" : "tasks")
+                    Text(incompleteTodayCount == 1 ? String(localized: "task") : String(localized: "tasks"))
                         .font(.system(size: 10, weight: .medium))
                         .foregroundStyle(.secondary)
                 }

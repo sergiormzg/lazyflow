@@ -5,6 +5,12 @@ import LazyflowCore
 /// Following Apple's WWDC25 prompt design best practices
 enum PromptTemplates {
 
+    /// Keep the response schema stable while localizing user-facing prose.
+    private static var localizedResponseInstruction: String {
+        guard Bundle.main.preferredLocalizations.first?.hasPrefix("es") == true else { return "" }
+        return "\nWrite all user-facing natural-language text in Mexican Spanish (es-MX). Preserve JSON keys, enum values, IDs, ISO dates and required schema exactly. Preserve proper names and explicitly supplied list/category names."
+    }
+
     // MARK: - System Prompts (Instructions)
 
     /// System prompt for task analysis - provides role and behavioral guidelines
@@ -22,7 +28,7 @@ enum PromptTemplates {
     NEVER include sensitive, harmful, or inappropriate content.
 
     Respond ONLY in the specified JSON format.
-    """
+    """ + localizedResponseInstruction
 
     /// System prompt for daily summaries
     static let dailySummarySystemPrompt = """
@@ -35,7 +41,7 @@ enum PromptTemplates {
     - Suggest actionable next steps when appropriate
 
     Respond ONLY in the specified JSON format.
-    """
+    """ + localizedResponseInstruction
 
     /// System prompt for morning briefings
     static let morningBriefingSystemPrompt = """
@@ -48,7 +54,7 @@ enum PromptTemplates {
     - Highlight priorities and suggest focus areas
 
     Respond ONLY in the specified JSON format.
-    """
+    """ + localizedResponseInstruction
 
     // MARK: - Duration Estimation Prompt
 
@@ -687,7 +693,7 @@ enum PromptTemplates {
     2. If a line has bullet items (- or *) or numbered items below it, that line is the PARENT and those items are its SUBTASKS.
     3. If all items are independent (no bullets under a heading), return flat tasks with empty subtasks arrays.
     4. Respond with ONLY a JSON array. No other text.
-    """
+    """ + localizedResponseInstruction
 
     /// Build prompt for extracting tasks from a quick note
     static func buildNoteExtractionPrompt(

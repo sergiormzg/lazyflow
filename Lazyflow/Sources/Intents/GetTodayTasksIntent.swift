@@ -22,7 +22,7 @@ struct GetTodayTasksIntent: AppIntent {
 
         let count = tasks.count
         let topTasks = tasks.prefix(3).map { "- \($0.title)" }.joined(separator: "\n")
-        let summary = count > 3 ? "\n...and \(count - 3) more" : ""
+        let summary = count > 3 ? String(localized: "\n...and \(count - 3) more") : ""
 
         return .result(dialog: "You have \(count) task\(count == 1 ? "" : "s") today:\n\(topTasks)\(summary)")
     }

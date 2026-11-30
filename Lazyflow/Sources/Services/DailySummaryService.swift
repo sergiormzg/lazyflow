@@ -506,23 +506,23 @@ final class DailySummaryService {
 
     func getDefaultEncouragement(streak: Int, score: Double) -> String {
         if streak >= 30 {
-            return "Incredible! \(streak) days strong. You're unstoppable!"
+            return String(localized: "Incredible! \(streak) days strong. You're unstoppable!")
         } else if streak >= 14 {
-            return "Two weeks of consistency! Your dedication is inspiring."
+            return String(localized: "Two weeks of consistency! Your dedication is inspiring.")
         } else if streak >= 7 {
-            return "A full week streak! You're building great habits."
+            return String(localized: "A full week streak! You're building great habits.")
         } else if streak >= 3 {
-            return "Keep the momentum going! \(streak) days and counting."
+            return String(localized: "Keep the momentum going! \(streak) days and counting.")
         } else if streak == 1 {
-            return "Great start! Every journey begins with a single step."
+            return String(localized: "Great start! Every journey begins with a single step.")
         } else if score >= 80 {
-            return "Excellent productivity today! Well done."
+            return String(localized: "Excellent productivity today! Well done.")
         } else if score >= 50 {
-            return "Solid progress! Keep up the good work."
+            return String(localized: "Solid progress! Keep up the good work.")
         } else if score > 0 {
-            return "Every completed task counts. Tomorrow is a fresh start!"
+            return String(localized: "Every completed task counts. Tomorrow is a fresh start!")
         } else {
-            return "Ready to tackle some tasks? You've got this!"
+            return String(localized: "Ready to tackle some tasks? You've got this!")
         }
     }
 
@@ -1085,38 +1085,38 @@ final class DailySummaryService {
 
     private func getDefaultMorningSummary(briefing: MorningBriefingData) -> String {
         if briefing.yesterdayCompleted > 0 {
-            return "Good morning! Yesterday you completed \(briefing.yesterdayCompleted) tasks. Let's build on that momentum today."
+            return String(localized: "Good morning! Yesterday you completed \(briefing.yesterdayCompleted) tasks. Let's build on that momentum today.")
         } else if briefing.yesterdayPlanned == 0 {
             // No tasks were planned yesterday - skip referencing it
-            return "Good morning! You have \(briefing.todayTasks.count) tasks ready for today."
+            return String(localized: "Good morning! You have \(briefing.todayTasks.count) tasks ready for today.")
         } else {
             // Tasks were planned but none completed - be honest but encouraging
-            return "Good morning! Today is a fresh start. Let's make it count."
+            return String(localized: "Good morning! Today is a fresh start. Let's make it count.")
         }
     }
 
     private func getDefaultTodayFocus(briefing: MorningBriefingData) -> String {
         if briefing.todayHighPriority > 0 {
-            return "Focus on your \(briefing.todayHighPriority) high-priority tasks first."
+            return String(localized: "Focus on your \(briefing.todayHighPriority) high-priority tasks first.")
         } else if briefing.todayOverdue > 0 {
-            return "Start by clearing your \(briefing.todayOverdue) overdue tasks."
+            return String(localized: "Start by clearing your \(briefing.todayOverdue) overdue tasks.")
         } else if briefing.todayTasks.isEmpty {
-            return "Plan your day by adding some tasks to tackle."
+            return String(localized: "Plan your day by adding some tasks to tackle.")
         } else {
-            return "You have \(briefing.todayTasks.count) tasks lined up for today."
+            return String(localized: "You have \(briefing.todayTasks.count) tasks lined up for today.")
         }
     }
 
     private func getDefaultMorningMotivation(briefing: MorningBriefingData) -> String {
         let streak = briefing.weeklyStats.currentStreak
         if streak >= 7 {
-            return "Amazing \(streak)-day streak! Keep the momentum going!"
+            return String(localized: "Amazing \(streak)-day streak! Keep the momentum going!")
         } else if streak >= 3 {
-            return "\(streak) days strong! You're building great habits."
+            return String(localized: "\(streak) days strong! You're building great habits.")
         } else if briefing.weeklyStats.averageCompletionRate >= 70 {
-            return "Great week so far! You've got this."
+            return String(localized: "Great week so far! You've got this.")
         } else {
-            return "Every day is a chance to be productive. Let's make today count!"
+            return String(localized: "Every day is a chance to be productive. Let's make today count!")
         }
     }
 }
