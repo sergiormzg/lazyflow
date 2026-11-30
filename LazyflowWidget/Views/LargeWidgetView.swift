@@ -124,7 +124,7 @@ struct TaskSectionView: View {
                 Image(systemName: icon)
                     .font(.system(size: 11, weight: .semibold))
                     .foregroundStyle(iconColor)
-                Text(title)
+                Text(LocalizedStringKey(title))
                     .font(.system(size: 12, weight: .bold))
                     .foregroundStyle(iconColor)
                 Text("(\(tasks.count + remainingCount))")
