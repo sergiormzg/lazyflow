@@ -1,2078 +1,3506 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "" : {
-
-    },
-    "·" : {
-
-    },
-    "\"%@\" has been marked complete." : {
-
-    },
-    "\"Delete Everything\" will remove data from ALL devices synced with this iCloud account." : {
-
-    },
-    "(%lld)" : {
-
-    },
-    "%@ free" : {
-
-    },
-    "%@ Severity" : {
-
-    },
-    "%@, %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@, %2$@"
+  "sourceLanguage": "en",
+  "strings": {
+    "": {},
+    "·": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "·"
           }
         }
       }
     },
-    "%@, %lld task%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@, %2$lld task%3$@"
+    "\"%@\" has been marked complete.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se completó \"%@\"."
           }
         }
       }
     },
-    "%@, all day event" : {
-
-    },
-    "%@, completed" : {
-
-    },
-    "%@: %@. %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@: %2$@. %3$@"
+    "\"Delete Everything\" will remove data from ALL devices synced with this iCloud account.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\"Eliminar todo\" borrará los datos de TODOS los dispositivos sincronizados con esta cuenta de iCloud."
           }
         }
       }
     },
-    "%@%@%@%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@%2$@%3$@%4$@"
+    "(%lld)": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(%lld)"
           }
         }
       }
     },
-    "%lld" : {
-
-    },
-    "%lld change%@ pending" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld change%2$@ pending"
+    "%@ free": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ gratis"
           }
         }
       }
     },
-    "%lld Conflicts Found" : {
-
-    },
-    "%lld days to next milestone" : {
-
-    },
-    "%lld event%@ selected" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld event%2$@ selected"
+    "%@ Severity": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gravedad: %@"
           }
         }
       }
     },
-    "%lld high severity" : {
-
-    },
-    "%lld models available" : {
-
-    },
-    "%lld models available (%lld free)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld models available (%2$lld free)"
+    "%@, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@, %2$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@"
           }
         }
       }
     },
-    "%lld of %lld completed today" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld of %2$lld completed today"
+    "%@, %lld task%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@, %2$lld task%3$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld tarea%3$@"
           }
         }
       }
     },
-    "%lld of %lld models are free" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld of %2$lld models are free"
+    "%@, all day event": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, evento de todo el día"
           }
         }
       }
     },
-    "%lld of %lld subtasks completed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld of %2$lld subtasks completed"
+    "%@, completed": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, completado"
           }
         }
       }
     },
-    "%lld of %lld subtasks completed. %@ subtasks" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld of %2$lld subtasks completed. %3$@ subtasks"
+    "%@: %@. %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: %2$@. %3$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@. %3$@"
           }
         }
       }
     },
-    "%lld of %lld subtasks. %@ to %@ subtasks" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld of %2$lld subtasks. %3$@ to %4$@ subtasks"
+    "%@%@%@%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@%2$@%3$@%4$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@%2$@%3$@%4$@"
           }
         }
       }
     },
-    "%lld result%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld result%2$@"
+    "%lld": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         }
       }
     },
-    "%lld Schedule Conflict%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld Schedule Conflict%2$@"
+    "%lld change%@ pending": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld change%2$@ pending"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld cambio%2$@ pendiente(s)"
           }
         }
       }
     },
-    "%lld selected" : {
-
-    },
-    "%lld task%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld task%2$@"
+    "%lld Conflicts Found": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld conflictos encontrados"
           }
         }
       }
     },
-    "%lld task%@ analyzed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld task%2$@ analyzed"
+    "%lld days to next milestone": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld días para el siguiente objetivo"
           }
         }
       }
     },
-    "%lld Task%@ Created" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld Task%2$@ Created"
+    "%lld event%@ selected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld event%2$@ selected"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld evento%2$@ seleccionado(s)"
           }
         }
       }
     },
-    "%lld tasks" : {
-
-    },
-    "%lld tasks need categorization" : {
-
-    },
-    "%lld times AI suggestions were shown" : {
-
-    },
-    "%lld total" : {
-
-    },
-    "%lld." : {
-
-    },
-    "%lld/%lld" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld/%2$lld"
+    "%lld high severity": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de gravedad alta"
           }
         }
       }
     },
-    "%lld/%lld completed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld/%2$lld completed"
+    "%lld models available": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld modelos disponibles"
           }
         }
       }
     },
-    "%lld/%lld done" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld/%2$lld done"
+    "%lld models available (%lld free)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld models available (%2$lld free)"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld modelos disponibles (%2$lld gratis)"
           }
         }
       }
     },
-    "%lld/%lld subtasks" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld/%2$lld subtasks"
+    "%lld of %lld completed today": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld completed today"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld completados hoy"
           }
         }
       }
     },
-    "%lld%%" : {
-
-    },
-    "%lld%% done" : {
-
-    },
-    "%lldh %lldm" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lldh %2$lldm"
+    "%lld of %lld models are free": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld models are free"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld modelos son gratis"
           }
         }
       }
     },
-    "%lldm" : {
-
-    },
-    "%lldm of %lldm" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lldm of %2$lldm"
+    "%lld of %lld subtasks completed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld subtasks completed"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld subtareas completadas"
           }
         }
       }
     },
-    "• %@" : {
-
-    },
-    "• %@/wk" : {
-
-    },
-    "• %lld overdue" : {
-
-    },
-    "+ %lld more" : {
-
-    },
-    "+ %lld more tasks" : {
-
-    },
-    "+%lld more" : {
-
-    },
-    "+%lld more categories" : {
-
-    },
-    "+%lld more lists" : {
-
-    },
-    "⚠️ Custom endpoints may send your task data to external servers. Ensure you trust the endpoint provider." : {
-
-    },
-    "⚠️ This will permanently delete all tasks and lists from this device AND all other devices synced with your iCloud account. This cannot be undone!" : {
-
-    },
-    "About" : {
-
-    },
-    "About Lazyflow" : {
-
-    },
-    "accepted" : {
-
-    },
-    "Accessibility" : {
-
-    },
-    "Active Hours" : {
-
-    },
-    "Add" : {
-
-    },
-    "Add custom category" : {
-
-    },
-    "Add Date" : {
-
-    },
-    "Add list" : {
-
-    },
-    "Add notes" : {
-
-    },
-    "Add some tasks to see your morning briefing" : {
-
-    },
-    "Add subtask" : {
-
-    },
-    "Add Subtask" : {
-
-    },
-    "Add task" : {
-
-    },
-    "Add task to %@" : {
-
-    },
-    "Add Time" : {
-
-    },
-    "AI Acceptance Rate" : {
-
-    },
-    "AI Acceptance Rate, %@" : {
-
-    },
-    "AI Analysis" : {
-
-    },
-    "AI estimates how long tasks will take" : {
-
-    },
-    "AI Features" : {
-
-    },
-    "AI Impressions" : {
-
-    },
-    "AI Provider" : {
-
-    },
-    "AI Quality" : {
-
-    },
-    "AI Quality: Correction and refinement rates" : {
-
-    },
-    "AI Settings" : {
-
-    },
-    "AI Settings%@" : {
-
-    },
-    "AI Suggest" : {
-
-    },
-    "AI Suggestions" : {
-
-    },
-    "AI suggests creating this category for tasks like yours" : {
-
-    },
-    "AI suggests task priority levels" : {
-
-    },
-    "AI Summary" : {
-
-    },
-    "All" : {
-
-    },
-    "All Day" : {
-
-    },
-    "All day: %@" : {
-
-    },
-    "All feature flags will revert to their compile-time defaults." : {
-
-    },
-    "All Lists" : {
-
-    },
-    "All Set!" : {
-
-    },
-    "All subtasks complete!" : {
-
-    },
-    "Analytics" : {
-
-    },
-    "Analytics: Category and list insights" : {
-
-    },
-    "Analyze Uncategorized Tasks" : {
-
-    },
-    "Analyzing your note..." : {
-
-    },
-    "Analyzing..." : {
-
-    },
-    "API Key" : {
-
-    },
-    "API Key (optional)" : {
-
-    },
-    "Appearance" : {
-
-    },
-    "Apple Intelligence runs entirely on your device. No data leaves your device. Requires iOS 18.4 or later." : {
-
-    },
-    "Applied" : {
-
-    },
-    "Apply" : {
-
-    },
-    "Apply %lld" : {
-
-    },
-    "Apply All Suggestions" : {
-
-    },
-    "Apply suggestion" : {
-
-    },
-    "Are you sure you want to delete \"%@\"? Tasks using this category will be set to Uncategorized." : {
-
-    },
-    "Are you sure you want to remove %@? You'll need to reconfigure it to use it again." : {
-
-    },
-    "As you use AI features like task suggestions, Morning Briefings, and Daily Summaries, quality metrics will appear here." : {
-
-    },
-    "at %@" : {
-
-    },
-    "Auto-Hide Frequently Skipped" : {
-
-    },
-    "Auto-Suggest" : {
-
-    },
-    "Auto-Sync to Calendar" : {
-
-    },
-    "Automatically categorize and estimate duration for tasks without a category." : {
-
-    },
-    "Automatically reschedule all %lld tasks to their optimal times." : {
-
-    },
-    "Avg Rate" : {
-
-    },
-    "Batch Analysis" : {
-
-    },
-    "Best" : {
-
-    },
-    "Best day: %@" : {
-
-    },
-    "Break Interval: %lld min" : {
-
-    },
-    "Busy-Only Privacy Mode" : {
-
-    },
-    "Calendar" : {
-
-    },
-    "Calendar Access Denied" : {
-
-    },
-    "Calendar access needed" : {
-
-    },
-    "Calendar Access Needed" : {
-
-    },
-    "Calendar Access Required" : {
-
-    },
-    "Calendar access was denied. Please enable it in Settings to view your events." : {
-
-    },
-    "Calendar access was previously denied. Please enable it in Settings to use this feature." : {
-
-    },
-    "Calendar Sync" : {
-
-    },
-    "Calendar-First Todo App" : {
-
-    },
-    "Cancel" : {
-
-    },
-    "Cancel adding subtask" : {
-
-    },
-    "Carryover" : {
-
-    },
-    "Categories" : {
-
-    },
-    "Categories: Browse tasks by category" : {
-
-    },
-    "Category" : {
-
-    },
-    "Category distribution chart" : {
-
-    },
-    "Category Name" : {
-
-    },
-    "Category: %@" : {
-
-    },
-    "Check" : {
-
-    },
-    "Checking permissions..." : {
-
-    },
-    "Clear" : {
-
-    },
-    "Clear All" : {
-
-    },
-    "Clear All Filters" : {
-
-    },
-    "Clear Cache" : {
-
-    },
-    "Clear Local Cache" : {
-
-    },
-    "Clear Local Cache?" : {
-
-    },
-    "Clear search" : {
-
-    },
-    "Clears learned Plan Your Day patterns" : {
-
-    },
-    "Close Focus Mode" : {
-
-    },
-    "Cloud only · Keeps local data" : {
-
-    },
-    "Color" : {
-
-    },
-    "Color %@" : {
-
-    },
-    "Color option" : {
-
-    },
-    "complete" : {
-
-    },
-    "Complete %@" : {
-
-    },
-    "Complete Next Task" : {
-
-    },
-    "Complete some tasks to see your daily summary" : {
-
-    },
-    "Complete Task" : {
-
-    },
-    "Completed" : {
-
-    },
-    "Completed Tasks" : {
-
-    },
-    "Completed: %@" : {
-
-    },
-    "Completion" : {
-
-    },
-    "Configuration" : {
-
-    },
-    "Configure" : {
-
-    },
-    "Configure %@" : {
-
-    },
-    "Configure AI provider and features" : {
-
-    },
-    "Configure task reminder notifications" : {
-
-    },
-    "Confirm subtask" : {
-
-    },
-    "Conflicts with" : {
-
-    },
-    "Conflicts with task" : {
-
-    },
-    "Continue" : {
-
-    },
-    "Create" : {
-
-    },
-    "Create & Apply" : {
-
-    },
-    "Create %lld Task%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Create %1$lld Task%2$@"
+    "%lld of %lld subtasks completed. %@ subtasks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld subtasks completed. %3$@ subtasks"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld subtareas completadas. %3$@ subtareas"
           }
         }
       }
     },
-    "Create Category" : {
-
-    },
-    "Create List" : {
-
-    },
-    "Create New Category" : {
-
-    },
-    "Create Task" : {
-
-    },
-    "Created" : {
-
-    },
-    "Created task: %@" : {
-
-    },
-    "Creates a new task in Lazyflow" : {
-
-    },
-    "Creating tasks..." : {
-
-    },
-    "Custom Categories" : {
-
-    },
-    "Daily Summary" : {
-
-    },
-    "Daily Summary: Track your productivity%@" : {
-
-    },
-    "Danger Zone" : {
-
-    },
-    "Data" : {
-
-    },
-    "Data is stored locally on this device only." : {
-
-    },
-    "Data Management" : {
-
-    },
-    "Date" : {
-
-    },
-    "Date detected: \"%@\"" : {
-
-    },
-    "Date Range" : {
-
-    },
-    "Day" : {
-
-    },
-    "day streak" : {
-
-    },
-    "Default Reminder Time" : {
-
-    },
-    "Delete" : {
-
-    },
-    "Delete %@" : {
-
-    },
-    "Delete All" : {
-
-    },
-    "Delete Category?" : {
-
-    },
-    "Delete Event" : {
-
-    },
-    "Delete Everything" : {
-
-    },
-    "Delete Everything?" : {
-
-    },
-    "Delete from iCloud" : {
-
-    },
-    "Delete iCloud Data" : {
-
-    },
-    "Delete iCloud Data?" : {
-
-    },
-    "Delete List" : {
-
-    },
-    "Delete List?" : {
-
-    },
-    "Delete Note?" : {
-
-    },
-    "Delete Subtask" : {
-
-    },
-    "Delete Task" : {
-
-    },
-    "Description" : {
-
-    },
-    "Deselect All" : {
-
-    },
-    "Developer" : {
-
-    },
-    "Dismiss date suggestion" : {
-
-    },
-    "Done" : {
-
-    },
-    "Double tap to create task instantly, or long press for options" : {
-
-    },
-    "Double tap to edit subtask" : {
-
-    },
-    "Double tap to toggle completion" : {
-
-    },
-    "Double tap to view details" : {
-
-    },
-    "Double tap to view event options" : {
-
-    },
-    "Double-tap to edit" : {
-
-    },
-    "Double-tap to grant permission" : {
-
-    },
-    "Double-tap to view details" : {
-
-    },
-    "Due Date" : {
-
-    },
-    "Due Time" : {
-
-    },
-    "Due Today" : {
-
-    },
-    "Duration" : {
-
-    },
-    "e.g., \"Drink water\", \"Take a break\"" : {
-
-    },
-    "Edit Configuration" : {
-
-    },
-    "Edit list" : {
-
-    },
-    "Edit List" : {
-
-    },
-    "Edit note" : {
-
-    },
-    "Edit Note" : {
-
-    },
-    "Edit Subtask" : {
-
-    },
-    "Edit Task" : {
-
-    },
-    "Eligible tasks (with date, time, and duration) are auto-synced to a dedicated Lazyflow calendar. Changes made in Apple Calendar sync back to your tasks." : {
-
-    },
-    "Empty" : {
-
-    },
-    "Enable" : {
-
-    },
-    "Enable Calendar Access" : {
-
-    },
-    "Enable calendar access to view your events and schedule tasks as time blocks." : {
-
-    },
-    "Enable iCloud Sync" : {
-
-    },
-    "Enable iCloud sync to access your tasks on all your Apple devices. You can change this later in Settings." : {
-
-    },
-    "Enable notifications in Settings to receive task reminders. Tap Open Settings, then tap Notifications." : {
-
-    },
-    "Enable to sync tasks across your Apple devices." : {
-
-    },
-    "End Date" : {
-
-    },
-    "End Time" : {
-
-    },
-    "Endpoint URL" : {
-
-    },
-    "Ends on" : {
-
-    },
-    "Enter Focus" : {
-
-    },
-    "Enter Manually" : {
-
-    },
-    "Enter your thought, idea, or task" : {
-
-    },
-    "Est: %@" : {
-
-    },
-    "Est. %@" : {
-
-    },
-    "Estimate Duration" : {
-
-    },
-    "Estimated Duration" : {
-
-    },
-    "Estimated: %@" : {
-
-    },
-    "Evening Reminder" : {
-
-    },
-    "Events show \"Focus Block\" instead of task title" : {
-
-    },
-    "Events you consistently skip will be hidden by default. You can always reveal them." : {
-
-    },
-    "Every" : {
-
-    },
-    "Every %lld day%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Every %1$lld day%2$@"
+    "%lld of %lld subtasks. %@ to %@ subtasks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld subtasks. %3$@ to %4$@ subtasks"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld subtareas. %3$@ a %4$@ subtareas"
           }
         }
       }
     },
-    "External" : {
-
-    },
-    "Extract" : {
-
-    },
-    "Extract Again" : {
-
-    },
-    "Extract tasks" : {
-
-    },
-    "Extract Tasks" : {
-
-    },
-    "Extract tasks again" : {
-
-    },
-    "Feature Flags" : {
-
-    },
-    "Filters" : {
-
-    },
-    "Focus" : {
-
-    },
-    "Focus Mode" : {
-
-    },
-    "FREE" : {
-
-    },
-    "Frequency" : {
-
-    },
-    "From" : {
-
-    },
-    "From Event" : {
-
-    },
-    "From your note:" : {
-
-    },
-    "Generate a new AI-powered briefing" : {
-
-    },
-    "Generate a new AI-powered summary" : {
-
-    },
-    "Generating your summary..." : {
-
-    },
-    "Get a notification and prompt card to review your day. Access your summary anytime from More > Daily Summary." : {
-
-    },
-    "Get a prompt card on Today and optional notification to view your morning briefing. Access it anytime from More > Morning Briefing." : {
-
-    },
-    "Get Started" : {
-
-    },
-    "Get Today's Tasks" : {
-
-    },
-    "Good Morning" : {
-
-    },
-    "Grant calendar access in Settings to\nreview events and plan your day." : {
-
-    },
-    "Great focus!" : {
-
-    },
-    "Great!" : {
-
-    },
-    "Haptic Feedback" : {
-
-    },
-    "Hide %lld usually skipped" : {
-
-    },
-    "High" : {
-
-    },
-    "History" : {
-
-    },
-    "History: View completed tasks" : {
-
-    },
-    "hour%@" : {
-
-    },
-    "Hours" : {
-
-    },
-    "iCloud" : {
-
-    },
-    "iCloud Sync" : {
-
-    },
-    "Icon" : {
-
-    },
-    "Icon %@" : {
-
-    },
-    "In iCloud" : {
-
-    },
-    "In progress" : {
-
-    },
-    "Individual Conflicts" : {
-
-    },
-    "Info" : {
-
-    },
-    "Insights" : {
-
-    },
-    "Jot down a thought, idea, or task..." : {
-
-    },
-    "Keep Event" : {
-
-    },
-    "Later" : {
-
-    },
-    "Lazyflow" : {
-
-    },
-    "Lazyflow helps engineers manage their tasks and time by seamlessly integrating todo lists with your calendar. See what's due, when you're free, and plan your day with ease." : {
-
-    },
-    "Let's Go!" : {
-
-    },
-    "Life %lld%%" : {
-
-    },
-    "List" : {
-
-    },
-    "List Name" : {
-
-    },
-    "Lists" : {
-
-    },
-    "Lists your tasks for today" : {
-
-    },
-    "Lists: Organize your tasks" : {
-
-    },
-    "Live Activity" : {
-
-    },
-    "Loading your calendar..." : {
-
-    },
-    "Local + iCloud · All devices" : {
-
-    },
-    "Local data only" : {
-
-    },
-    "Local only · iCloud backup kept" : {
-
-    },
-    "Low" : {
-
-    },
-    "Manage categories" : {
-
-    },
-    "Mark %@ complete" : {
-
-    },
-    "Mark %@ incomplete" : {
-
-    },
-    "Mark complete" : {
-
-    },
-    "Mark Complete" : {
-
-    },
-    "Mark incomplete" : {
-
-    },
-    "Mark Incomplete" : {
-
-    },
-    "Mark subtask complete" : {
-
-    },
-    "Mark subtask incomplete" : {
-
-    },
-    "Marks task as done" : {
-
-    },
-    "Marks your highest priority task as complete" : {
-
-    },
-    "Me" : {
-
-    },
-    "Medium" : {
-
-    },
-    "Milestone reached!" : {
-
-    },
-    "Model" : {
-
-    },
-    "Model Details" : {
-
-    },
-    "Model ID" : {
-
-    },
-    "Model Name" : {
-
-    },
-    "More" : {
-
-    },
-    "More options" : {
-
-    },
-    "Morning Briefing" : {
-
-    },
-    "Morning Briefing: Yesterday's recap and today's plan" : {
-
-    },
-    "Morning Reminder" : {
-
-    },
-    "Move %@ down" : {
-
-    },
-    "Move %@ up" : {
-
-    },
-    "Move to Today" : {
-
-    },
-    "My Lists" : {
-
-    },
-    "Name" : {
-
-    },
-    "Navigate" : {
-
-    },
-    "New List" : {
-
-    },
-    "New note" : {
-
-    },
-    "New Task" : {
-
-    },
-    "Next Up" : {
-
-    },
-    "Next up: %@" : {
-
-    },
-    "Next Week" : {
-
-    },
-    "Next: %@" : {
-
-    },
-    "No activity in %lld+ days" : {
-
-    },
-    "No AI data yet" : {
-
-    },
-    "No alternative suggestions right now" : {
-
-    },
-    "No custom categories" : {
-
-    },
-    "No custom categories yet" : {
-
-    },
-    "No custom lists yet" : {
-
-    },
-    "No List" : {
-
-    },
-    "No meetings today" : {
-
-    },
-    "No new calendar events to review.\nAll events are already linked to tasks." : {
-
-    },
-    "No quick notes yet" : {
-
-    },
-    "No Results" : {
-
-    },
-    "No subtasks yet" : {
-
-    },
-    "No tasks completed today" : {
-
-    },
-    "No tasks match \"%@\"" : {
-
-    },
-    "No tasks to complete today!" : {
-
-    },
-    "None" : {
-
-    },
-    "Not now" : {
-
-    },
-    "Not Now" : {
-
-    },
-    "Note: %@" : {
-
-    },
-    "Notes" : {
-
-    },
-    "Notes (optional)" : {
-
-    },
-    "Notification Settings" : {
-
-    },
-    "Notifications" : {
-
-    },
-    "Notifications Disabled" : {
-
-    },
-    "Notifications Enabled" : {
-
-    },
-    "Offline · Changes will sync when online" : {
-
-    },
-    "OK" : {
-
-    },
-    "Ollama runs locally on your Mac. Your data stays on your local network." : {
-
-    },
-    "On days" : {
-
-    },
-    "On Task Completion" : {
-
-    },
-    "On This Device" : {
-
-    },
-    "Open Settings" : {
-
-    },
-    "Open Task Details" : {
-
-    },
-    "Opens a quick note for capturing thoughts. Drag to reposition." : {
-
-    },
-    "Opens task details" : {
-
-    },
-    "Other Options" : {
-
-    },
-    "Over estimate" : {
-
-    },
-    "Overdue" : {
-
-    },
-    "Overdue — consider finishing today" : {
-
-    },
-    "OVERRIDE" : {
-
-    },
-    "Overrides are stored locally and persist across app launches. They do not affect other devices." : {
-
-    },
-    "Page %lld of %lld" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Page %1$lld of %2$lld"
+    "%lld result%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld result%2$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld resultado%2$@"
           }
         }
       }
     },
-    "Pause" : {
-
-    },
-    "Pause timer" : {
-
-    },
-    "Pause Working" : {
-
-    },
-    "Percentage of AI suggestions used as-is" : {
-
-    },
-    "Period" : {
-
-    },
-    "Plan Your Day" : {
-
-    },
-    "Please restart the app to enable iCloud sync." : {
-
-    },
-    "Preparing your morning briefing..." : {
-
-    },
-    "Preview" : {
-
-    },
-    "Priority" : {
-
-    },
-    "Privacy Policy" : {
-
-    },
-    "Processed" : {
-
-    },
-    "Productivity Tip" : {
-
-    },
-    "Promote" : {
-
-    },
-    "Promote to Task" : {
-
-    },
-    "Proposed Changes" : {
-
-    },
-    "Provider:" : {
-
-    },
-    "Push to Tomorrow" : {
-
-    },
-    "Quick Actions" : {
-
-    },
-    "Quick Capture" : {
-
-    },
-    "Quick Note" : {
-
-    },
-    "Quick Notes" : {
-
-    },
-    "Quick Options" : {
-
-    },
-    "Re-downloads from iCloud" : {
-
-    },
-    "Re-sync" : {
-
-    },
-    "Re-sync from iCloud" : {
-
-    },
-    "Re-sync from iCloud?" : {
-
-    },
-    "Ready to start your day!" : {
-
-    },
-    "Recalculate morning briefing data" : {
-
-    },
-    "Recalculate today's productivity stats" : {
-
-    },
-    "Recent task: %@" : {
-
-    },
-    "Recent Tasks" : {
-
-    },
-    "Recommended" : {
-
-    },
-    "Refresh briefing" : {
-
-    },
-    "Refresh summary" : {
-
-    },
-    "Regenerate AI briefing" : {
-
-    },
-    "Regenerate AI recap" : {
-
-    },
-    "Remind at" : {
-
-    },
-    "Reminder" : {
-
-    },
-    "Reminder Time" : {
-
-    },
-    "Reminders only during these hours" : {
-
-    },
-    "Reminders will be evenly distributed during active hours" : {
-
-    },
-    "Remove" : {
-
-    },
-    "Remove %@" : {
-
-    },
-    "Remove Date" : {
-
-    },
-    "Remove Provider" : {
-
-    },
-    "Removes all local data" : {
-
-    },
-    "Repeat" : {
-
-    },
-    "Repeat Interval" : {
-
-    },
-    "Repeat this task" : {
-
-    },
-    "Reset" : {
-
-    },
-    "Reset All Flags?" : {
-
-    },
-    "Reset All to Defaults" : {
-
-    },
-    "Reset Event Preferences" : {
-
-    },
-    "Reset Event Preferences?" : {
-
-    },
-    "Resolve" : {
-
-    },
-    "Resolve All Conflicts" : {
-
-    },
-    "Resolve Conflict" : {
-
-    },
-    "Restart Required" : {
-
-    },
-    "Resume" : {
-
-    },
-    "Resume focusing on %@" : {
-
-    },
-    "Resume working" : {
-
-    },
-    "Review calendar events and add tasks" : {
-
-    },
-    "Review Changes" : {
-
-    },
-    "Save" : {
-
-    },
-    "Schedule" : {
-
-    },
-    "Schedule Conflicts" : {
-
-    },
-    "Schedule Time Block" : {
-
-    },
-    "Schedule to Calendar" : {
-
-    },
-    "Search" : {
-
-    },
-    "Search completed tasks..." : {
-
-    },
-    "Search history" : {
-
-    },
-    "Search models" : {
-
-    },
-    "Search tasks..." : {
-
-    },
-    "See All" : {
-
-    },
-    "See your productivity stats for today" : {
-
-    },
-    "Select" : {
-
-    },
-    "Select All" : {
-
-    },
-    "Select Date" : {
-
-    },
-    "Select List" : {
-
-    },
-    "Select Model" : {
-
-    },
-    "Selected color" : {
-
-    },
-    "Set Due Date" : {
-
-    },
-    "Set Reminder" : {
-
-    },
-    "Set specific times" : {
-
-    },
-    "Set Up" : {
-
-    },
-    "Setting up your day..." : {
-
-    },
-    "Settings" : {
-
-    },
-    "Settings: Customize your experience" : {
-
-    },
-    "Show %lld usually skipped" : {
-
-    },
-    "Show AI suggestions when creating tasks" : {
-
-    },
-    "Show Completed Tasks" : {
-
-    },
-    "Show Free Models Only" : {
-
-    },
-    "Show Prompt After" : {
-
-    },
-    "Show Prompt on Today" : {
-
-    },
-    "Shows task progress on Lock Screen and Dynamic Island (iPhone 14+)" : {
-
-    },
-    "Sign in to iCloud in Settings to enable sync" : {
-
-    },
-    "Skip" : {
-
-    },
-    "Skip — Needs more focus" : {
-
-    },
-    "Skip — Not relevant" : {
-
-    },
-    "Skip — Wrong time" : {
-
-    },
-    "Skip onboarding and start using the app" : {
-
-    },
-    "Smart Lists" : {
-
-    },
-    "Smart Reschedule" : {
-
-    },
-    "Snooze 1 Hour" : {
-
-    },
-    "Snooze for later or skip to see a different suggestion" : {
-
-    },
-    "Snooze or skip suggestion" : {
-
-    },
-    "Snooze to Evening (6 PM)" : {
-
-    },
-    "Snooze to Tomorrow (9 AM)" : {
-
-    },
-    "Someday" : {
-
-    },
-    "Start" : {
-
-    },
-    "Start My Day" : {
-
-    },
-    "Start Time" : {
-
-    },
-    "Start working" : {
-
-    },
-    "Start Working" : {
-
-    },
-    "Start Your Day" : {
-
-    },
-    "Start your streak today!" : {
-
-    },
-    "Stop working" : {
-
-    },
-    "Storage" : {
-
-    },
-    "Streak" : {
-
-    },
-    "Subtask" : {
-
-    },
-    "Subtask suggestions are not available for subtasks" : {
-
-    },
-    "Subtask title" : {
-
-    },
-    "Subtasks" : {
-
-    },
-    "Suggest Priority" : {
-
-    },
-    "Suggested for you" : {
-
-    },
-    "Suggested Subtasks" : {
-
-    },
-    "Swipe left on a model for more details" : {
-
-    },
-    "Switch Task" : {
-
-    },
-    "Sync disabled" : {
-
-    },
-    "Sync is disabled. Data in iCloud will NOT be deleted unless you use \"Delete iCloud Data\"." : {
-
-    },
-    "Sync tasks and calendar events. Get notified for deadlines and daily briefings." : {
-
-    },
-    "Sync with iCloud?" : {
-
-    },
-    "Synced · %@" : {
-
-    },
-    "Syncing..." : {
-
-    },
-    "System" : {
-
-    },
-    "System Categories" : {
-
-    },
-    "System categories cannot be modified or deleted." : {
-
-    },
-    "Take a Break" : {
-
-    },
-    "Take Pomodoro Break" : {
-
-    },
-    "Tap + to create one" : {
-
-    },
-    "Tap Apply on suggestions you want to use" : {
-
-    },
-    "Tap the + button to capture a thought" : {
-
-    },
-    "Tap the download icon to fetch available models from the server." : {
-
-    },
-    "Tap to edit, swipe to delete, or drag to reorder." : {
-
-    },
-    "Target: 60% Work / 40% Life" : {
-
-    },
-    "task" : {
-
-    },
-    "Task" : {
-
-    },
-    "Task completed" : {
-
-    },
-    "Task Details" : {
-
-    },
-    "Task Preview" : {
-
-    },
-    "Task title" : {
-
-    },
-    "Task Title" : {
-
-    },
-    "tasks" : {
-
-    },
-    "Tasks" : {
-
-    },
-    "Tasks in this list will be moved to Inbox." : {
-
-    },
-    "Tasks stored locally only" : {
-
-    },
-    "Tasks sync automatically when you make changes." : {
-
-    },
-    "Tasks will be moved to Inbox when you delete this list." : {
-
-    },
-    "Terms of Service" : {
-
-    },
-    "Test Anyway" : {
-
-    },
-    "Test Connection" : {
-
-    },
-    "Theme" : {
-
-    },
-    "These permissions are optional." : {
-
-    },
-    "This note will be permanently deleted." : {
-
-    },
-    "This Week" : {
-
-    },
-    "This will clear all learned event preferences. The app will need to re-learn which events you typically skip or select." : {
-
-    },
-    "This will clear local data and re-download from iCloud. Your data is safe in the cloud." : {
-
-    },
-    "This will delete all your data stored in iCloud. Local data on this device will not be affected. Other devices will lose their synced data." : {
-
-    },
-    "This will permanently delete all data from this device. This cannot be undone." : {
-
-    },
-    "This will permanently delete all tasks and lists from this device. This cannot be undone." : {
-
-    },
-    "This will replace local data with data from iCloud. Any unsynced local changes will be lost." : {
-
-    },
-    "This will send a test request to %@. Your task data may be sent to external servers." : {
-
-    },
-    "Time" : {
-
-    },
-    "Time %lld" : {
-
-    },
-    "Time Block Preview" : {
-
-    },
-    "Time Period" : {
-
-    },
-    "Time Spent" : {
-
-    },
-    "Time Worked" : {
-
-    },
-    "Timer mode: %@" : {
-
-    },
-    "Timer: %@" : {
-
-    },
-    "Times" : {
-
-    },
-    "times per day" : {
-
-    },
-    "Title" : {
-
-    },
-    "To" : {
-
-    },
-    "Today" : {
-
-    },
-    "Today's Plan" : {
-
-    },
-    "Today's Priorities" : {
-
-    },
-    "Today's Schedule" : {
-
-    },
-    "Today's Tasks" : {
-
-    },
-    "Tomorrow" : {
-
-    },
-    "Tomorrow's priorities:" : {
-
-    },
-    "Track Today's Progress" : {
-
-    },
-    "Try Again" : {
-
-    },
-    "Try searching for" : {
-
-    },
-    "Un-apply suggestion" : {
-
-    },
-    "Undo" : {
-
-    },
-    "Unprocessed" : {
-
-    },
-    "Upcoming" : {
-
-    },
-    "Urgent" : {
-
-    },
-    "Use AI to extract tasks from this note" : {
-
-    },
-    "Usually skipped" : {
-
-    },
-    "Version" : {
-
-    },
-    "Version %@ (%@)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Version %1$@ (%2$@)"
+    "%lld Schedule Conflict%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld Schedule Conflict%2$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld conflicto%2$@ de horario"
           }
         }
       }
     },
-    "View" : {
-
-    },
-    "View Daily Summary" : {
-
-    },
-    "vs last %@" : {
-
-    },
-    "Week" : {
-
-    },
-    "What do these metrics mean?" : {
-
-    },
-    "What do you need to do?" : {
-
-    },
-    "Work %lld%%" : {
-
-    },
-    "Work Interval: %lld min" : {
-
-    },
-    "Yesterday" : {
-
-    },
-    "You" : {
-
-    },
-    "You have %lld task%@ planned for today" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "You have %1$lld task%2$@ planned for today"
+    "%lld selected": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld seleccionados"
           }
         }
       }
     },
-    "You have %lld task%@ today:\n%@%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "You have %1$lld task%2$@ today:\n%3$@%4$@"
+    "%lld task%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld task%2$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld tarea%2$@"
           }
         }
       }
     },
-    "You have no tasks for today. Enjoy your free time!" : {
-
+    "%lld task%@ analyzed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld task%2$@ analyzed"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld tarea%2$@ analizada(s)"
+          }
+        }
+      }
     },
-    "You're All Set!" : {
-
+    "%lld Task%@ Created": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld Task%2$@ Created"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld tarea%2$@ creada(s)"
+          }
+        }
+      }
     },
-    "Your note has been processed" : {
-
+    "%lld tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tareas"
+          }
+        }
+      }
     },
-    "Your task data will be sent to external servers when using this provider." : {
-
-    }
+    "%lld tasks need categorization": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tareas sin categoría"
+          }
+        }
+      }
+    },
+    "%lld times AI suggestions were shown": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld veces que se mostraron sugerencias de IA"
+          }
+        }
+      }
+    },
+    "%lld total": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld en total"
+          }
+        }
+      }
+    },
+    "%lld.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld."
+          }
+        }
+      }
+    },
+    "%lld/%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld/%2$lld"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "%lld/%lld completed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld/%2$lld completed"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$lld completadas"
+          }
+        }
+      }
+    },
+    "%lld/%lld done": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld/%2$lld done"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$lld listas"
+          }
+        }
+      }
+    },
+    "%lld/%lld subtasks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld/%2$lld subtasks"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$lld subtareas"
+          }
+        }
+      }
+    },
+    "%lld%%": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%%"
+          }
+        }
+      }
+    },
+    "%lld%% done": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%% completado"
+          }
+        }
+      }
+    },
+    "%lldh %lldm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lldh %2$lldm"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld h %2$lld min"
+          }
+        }
+      }
+    },
+    "%lldm": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min"
+          }
+        }
+      }
+    },
+    "%lldm of %lldm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lldm of %2$lldm"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld min de %2$lld min"
+          }
+        }
+      }
+    },
+    "• %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "• %@"
+          }
+        }
+      }
+    },
+    "• %@/wk": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "• %@/sem"
+          }
+        }
+      }
+    },
+    "• %lld overdue": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "• %lld vencidas"
+          }
+        }
+      }
+    },
+    "+ %lld more": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+ %lld más"
+          }
+        }
+      }
+    },
+    "+ %lld more tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+ %lld tareas más"
+          }
+        }
+      }
+    },
+    "+%lld more": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld más"
+          }
+        }
+      }
+    },
+    "+%lld more categories": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld categorías más"
+          }
+        }
+      }
+    },
+    "+%lld more lists": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld listas más"
+          }
+        }
+      }
+    },
+    "⚠️ Custom endpoints may send your task data to external servers. Ensure you trust the endpoint provider.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⚠️ Los servidores personalizados pueden recibir tus datos de tareas. Asegúrate de confiar en el proveedor."
+          }
+        }
+      }
+    },
+    "⚠️ This will permanently delete all tasks and lists from this device AND all other devices synced with your iCloud account. This cannot be undone!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⚠️ Esto eliminará permanentemente todas las tareas y listas de este dispositivo Y de todos los demás dispositivos sincronizados con tu cuenta de iCloud. ¡No se puede deshacer!"
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acerca de"
+          }
+        }
+      }
+    },
+    "About Lazyflow": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acerca de Lazyflow"
+          }
+        }
+      }
+    },
+    "accepted": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aceptadas"
+          }
+        }
+      }
+    },
+    "Accessibility": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accesibilidad"
+          }
+        }
+      }
+    },
+    "Active Hours": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horario activo"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar"
+          }
+        }
+      }
+    },
+    "Add custom category": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar categoría personalizada"
+          }
+        }
+      }
+    },
+    "Add Date": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar fecha"
+          }
+        }
+      }
+    },
+    "Add list": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar lista"
+          }
+        }
+      }
+    },
+    "Add notes": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar notas"
+          }
+        }
+      }
+    },
+    "Add some tasks to see your morning briefing": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrega algunas tareas para ver tu resumen matutino"
+          }
+        }
+      }
+    },
+    "Add subtask": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar subtarea"
+          }
+        }
+      }
+    },
+    "Add Subtask": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar subtarea"
+          }
+        }
+      }
+    },
+    "Add task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar tarea"
+          }
+        }
+      }
+    },
+    "Add task to %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar tarea a %@"
+          }
+        }
+      }
+    },
+    "Add Time": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar hora"
+          }
+        }
+      }
+    },
+    "AI Acceptance Rate": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aceptación de IA"
+          }
+        }
+      }
+    },
+    "AI Acceptance Rate, %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aceptación de IA, %@"
+          }
+        }
+      }
+    },
+    "AI Analysis": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análisis con IA"
+          }
+        }
+      }
+    },
+    "AI estimates how long tasks will take": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La IA calcula cuánto tiempo tomarán las tareas"
+          }
+        }
+      }
+    },
+    "AI Features": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones de IA"
+          }
+        }
+      }
+    },
+    "AI Impressions": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias de IA mostradas"
+          }
+        }
+      }
+    },
+    "AI Provider": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proveedor de IA"
+          }
+        }
+      }
+    },
+    "AI Quality": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calidad de la IA"
+          }
+        }
+      }
+    },
+    "AI Quality: Correction and refinement rates": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calidad de la IA: tasas de corrección y ajuste"
+          }
+        }
+      }
+    },
+    "AI Settings": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración de IA"
+          }
+        }
+      }
+    },
+    "AI Settings%@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración de IA%@"
+          }
+        }
+      }
+    },
+    "AI Suggest": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerir con IA"
+          }
+        }
+      }
+    },
+    "AI Suggestions": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias de IA"
+          }
+        }
+      }
+    },
+    "AI suggests creating this category for tasks like yours": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La IA sugiere crear esta categoría para tareas como las tuyas"
+          }
+        }
+      }
+    },
+    "AI suggests task priority levels": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La IA sugiere niveles de prioridad"
+          }
+        }
+      }
+    },
+    "AI Summary": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen con IA"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo"
+          }
+        }
+      }
+    },
+    "All Day": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo el día"
+          }
+        }
+      }
+    },
+    "All day: %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo el día: %@"
+          }
+        }
+      }
+    },
+    "All feature flags will revert to their compile-time defaults.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las funciones experimentales volverán a sus valores predeterminados de compilación."
+          }
+        }
+      }
+    },
+    "All Lists": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las listas"
+          }
+        }
+      }
+    },
+    "All Set!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Todo listo!"
+          }
+        }
+      }
+    },
+    "All subtasks complete!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Todas las subtareas están completas!"
+          }
+        }
+      }
+    },
+    "Analytics": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estadísticas"
+          }
+        }
+      }
+    },
+    "Analytics: Category and list insights": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estadísticas: información de categorías y listas"
+          }
+        }
+      }
+    },
+    "Analyze Uncategorized Tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizar tareas sin categoría"
+          }
+        }
+      }
+    },
+    "Analyzing your note...": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizando tu nota…"
+          }
+        }
+      }
+    },
+    "Analyzing...": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizando…"
+          }
+        }
+      }
+    },
+    "API Key": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API"
+          }
+        }
+      }
+    },
+    "API Key (optional)": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API (opcional)"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apariencia"
+          }
+        }
+      }
+    },
+    "Apple Intelligence runs entirely on your device. No data leaves your device. Requires iOS 18.4 or later.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence funciona completamente en tu dispositivo. Ningún dato sale de él. Requiere iOS 18.4 o posterior."
+          }
+        }
+      }
+    },
+    "Applied": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicado"
+          }
+        }
+      }
+    },
+    "Apply": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar"
+          }
+        }
+      }
+    },
+    "Apply %lld": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar %lld"
+          }
+        }
+      }
+    },
+    "Apply All Suggestions": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar todas las sugerencias"
+          }
+        }
+      }
+    },
+    "Apply suggestion": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar sugerencia"
+          }
+        }
+      }
+    },
+    "Are you sure you want to delete \"%@\"? Tasks using this category will be set to Uncategorized.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Seguro que quieres eliminar \"%@\"? Las tareas de esta categoría quedarán sin categoría."
+          }
+        }
+      }
+    },
+    "Are you sure you want to remove %@? You'll need to reconfigure it to use it again.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Seguro que quieres quitar %@? Tendrás que volver a configurarlo para usarlo."
+          }
+        }
+      }
+    },
+    "As you use AI features like task suggestions, Morning Briefings, and Daily Summaries, quality metrics will appear here.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al usar funciones de IA como sugerencias de tareas, resúmenes matutinos y diarios, aquí aparecerán métricas de calidad."
+          }
+        }
+      }
+    },
+    "at %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a las %@"
+          }
+        }
+      }
+    },
+    "Auto-Hide Frequently Skipped": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ocultar automáticamente eventos omitidos con frecuencia"
+          }
+        }
+      }
+    },
+    "Auto-Suggest": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias automáticas"
+          }
+        }
+      }
+    },
+    "Auto-Sync to Calendar": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronización automática con el calendario"
+          }
+        }
+      }
+    },
+    "Automatically categorize and estimate duration for tasks without a category.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categoriza y calcula automáticamente la duración de las tareas sin categoría."
+          }
+        }
+      }
+    },
+    "Automatically reschedule all %lld tasks to their optimal times.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprograma automáticamente las %lld tareas en los horarios más adecuados."
+          }
+        }
+      }
+    },
+    "Avg Rate": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa promedio"
+          }
+        }
+      }
+    },
+    "Batch Analysis": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análisis por lote"
+          }
+        }
+      }
+    },
+    "Best": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejor"
+          }
+        }
+      }
+    },
+    "Best day: %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejor día: %@"
+          }
+        }
+      }
+    },
+    "Break Interval: %lld min": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo de descanso: %lld min"
+          }
+        }
+      }
+    },
+    "Busy-Only Privacy Mode": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de privacidad: solo ocupado"
+          }
+        }
+      }
+    },
+    "Calendar": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calendario"
+          }
+        }
+      }
+    },
+    "Calendar Access Denied": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso al calendario denegado"
+          }
+        }
+      }
+    },
+    "Calendar access needed": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se necesita acceso al calendario"
+          }
+        }
+      }
+    },
+    "Calendar Access Needed": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se necesita acceso al calendario"
+          }
+        }
+      }
+    },
+    "Calendar Access Required": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se requiere acceso al calendario"
+          }
+        }
+      }
+    },
+    "Calendar access was denied. Please enable it in Settings to view your events.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se denegó el acceso al calendario. Actívalo en Configuración para ver tus eventos."
+          }
+        }
+      }
+    },
+    "Calendar access was previously denied. Please enable it in Settings to use this feature.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya se había denegado el acceso al calendario. Actívalo en Configuración para usar esta función."
+          }
+        }
+      }
+    },
+    "Calendar Sync": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronización del calendario"
+          }
+        }
+      }
+    },
+    "Calendar-First Todo App": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestor de tareas centrado en el calendario"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Cancel adding subtask": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar creación de subtarea"
+          }
+        }
+      }
+    },
+    "Carryover": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendientes trasladados"
+          }
+        }
+      }
+    },
+    "Categories": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categorías"
+          }
+        }
+      }
+    },
+    "Categories: Browse tasks by category": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categorías: explora las tareas por categoría"
+          }
+        }
+      }
+    },
+    "Category": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categoría"
+          }
+        }
+      }
+    },
+    "Category distribution chart": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfica de distribución por categoría"
+          }
+        }
+      }
+    },
+    "Category Name": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre de la categoría"
+          }
+        }
+      }
+    },
+    "Category: %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categoría: %@"
+          }
+        }
+      }
+    },
+    "Check": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobar"
+          }
+        }
+      }
+    },
+    "Checking permissions...": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobando permisos…"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar"
+          }
+        }
+      }
+    },
+    "Clear All": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar todo"
+          }
+        }
+      }
+    },
+    "Clear All Filters": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar todos los filtros"
+          }
+        }
+      }
+    },
+    "Clear Cache": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar caché"
+          }
+        }
+      }
+    },
+    "Clear Local Cache": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar caché local"
+          }
+        }
+      }
+    },
+    "Clear Local Cache?": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar caché local?"
+          }
+        }
+      }
+    },
+    "Clear search": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar búsqueda"
+          }
+        }
+      }
+    },
+    "Clears learned Plan Your Day patterns": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borra los patrones aprendidos de la planificación diaria"
+          }
+        }
+      }
+    },
+    "Close Focus Mode": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar modo concentración"
+          }
+        }
+      }
+    },
+    "Cloud only · Keeps local data": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo en la nube · Conserva los datos locales"
+          }
+        }
+      }
+    },
+    "Color": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color"
+          }
+        }
+      }
+    },
+    "Color %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color %@"
+          }
+        }
+      }
+    },
+    "Color option": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opción de color"
+          }
+        }
+      }
+    },
+    "complete": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "completado"
+          }
+        }
+      }
+    },
+    "Complete %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completar %@"
+          }
+        }
+      }
+    },
+    "Complete Next Task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completar siguiente tarea"
+          }
+        }
+      }
+    },
+    "Complete some tasks to see your daily summary": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completa algunas tareas para ver tu resumen diario"
+          }
+        }
+      }
+    },
+    "Complete Task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completar tarea"
+          }
+        }
+      }
+    },
+    "Completed": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completadas"
+          }
+        }
+      }
+    },
+    "Completed Tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tareas completadas"
+          }
+        }
+      }
+    },
+    "Completed: %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completado: %@"
+          }
+        }
+      }
+    },
+    "Completion": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finalización"
+          }
+        }
+      }
+    },
+    "Configuration": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración"
+          }
+        }
+      }
+    },
+    "Configure": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar"
+          }
+        }
+      }
+    },
+    "Configure %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar %@"
+          }
+        }
+      }
+    },
+    "Configure AI provider and features": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar proveedor y funciones de IA"
+          }
+        }
+      }
+    },
+    "Configure task reminder notifications": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar notificaciones de recordatorios de tareas"
+          }
+        }
+      }
+    },
+    "Confirm subtask": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmar subtarea"
+          }
+        }
+      }
+    },
+    "Conflicts with": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En conflicto con"
+          }
+        }
+      }
+    },
+    "Conflicts with task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En conflicto con la tarea"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        }
+      }
+    },
+    "Create": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear"
+          }
+        }
+      }
+    },
+    "Create & Apply": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear y aplicar"
+          }
+        }
+      }
+    },
+    "Create %lld Task%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Create %1$lld Task%2$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear %1$lld tarea%2$@"
+          }
+        }
+      }
+    },
+    "Create Category": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear categoría"
+          }
+        }
+      }
+    },
+    "Create List": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear lista"
+          }
+        }
+      }
+    },
+    "Create New Category": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear nueva categoría"
+          }
+        }
+      }
+    },
+    "Create Task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear tarea"
+          }
+        }
+      }
+    },
+    "Created": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creado"
+          }
+        }
+      }
+    },
+    "Created task: %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea creada: %@"
+          }
+        }
+      }
+    },
+    "Creates a new task in Lazyflow": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea una nueva tarea en Lazyflow"
+          }
+        }
+      }
+    },
+    "Creating tasks...": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creando tareas…"
+          }
+        }
+      }
+    },
+    "Custom Categories": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categorías personalizadas"
+          }
+        }
+      }
+    },
+    "Daily Summary": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen diario"
+          }
+        }
+      }
+    },
+    "Daily Summary: Track your productivity%@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen diario: revisa tu productividad%@"
+          }
+        }
+      }
+    },
+    "Danger Zone": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona de riesgo"
+          }
+        }
+      }
+    },
+    "Data": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos"
+          }
+        }
+      }
+    },
+    "Data is stored locally on this device only.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los datos se almacenan únicamente en este dispositivo."
+          }
+        }
+      }
+    },
+    "Data Management": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Administración de datos"
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha"
+          }
+        }
+      }
+    },
+    "Date detected: \"%@\"": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha detectada: \"%@\""
+          }
+        }
+      }
+    },
+    "Date Range": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rango de fechas"
+          }
+        }
+      }
+    },
+    "Day": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Día"
+          }
+        }
+      }
+    },
+    "day streak": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "días de racha"
+          }
+        }
+      }
+    },
+    "Default Reminder Time": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora predeterminada de recordatorio"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
+        }
+      }
+    },
+    "Delete %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar %@"
+          }
+        }
+      }
+    },
+    "Delete All": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar todo"
+          }
+        }
+      }
+    },
+    "Delete Category?": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar categoría?"
+          }
+        }
+      }
+    },
+    "Delete Event": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar evento"
+          }
+        }
+      }
+    },
+    "Delete Everything": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar todo"
+          }
+        }
+      }
+    },
+    "Delete Everything?": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar todo?"
+          }
+        }
+      }
+    },
+    "Delete from iCloud": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar de iCloud"
+          }
+        }
+      }
+    },
+    "Delete iCloud Data": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar datos de iCloud"
+          }
+        }
+      }
+    },
+    "Delete iCloud Data?": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar datos de iCloud?"
+          }
+        }
+      }
+    },
+    "Delete List": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar lista"
+          }
+        }
+      }
+    },
+    "Delete List?": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar lista?"
+          }
+        }
+      }
+    },
+    "Delete Note?": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar nota?"
+          }
+        }
+      }
+    },
+    "Delete Subtask": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar subtarea"
+          }
+        }
+      }
+    },
+    "Delete Task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar tarea"
+          }
+        }
+      }
+    },
+    "Description": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción"
+          }
+        }
+      }
+    },
+    "Deselect All": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deseleccionar todo"
+          }
+        }
+      }
+    },
+    "Developer": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desarrollador"
+          }
+        }
+      }
+    },
+    "Dismiss date suggestion": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar sugerencia de fecha"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Double tap to create task instantly, or long press for options": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para crear la tarea al instante o mantén presionado para ver opciones"
+          }
+        }
+      }
+    },
+    "Double tap to edit subtask": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para editar la subtarea"
+          }
+        }
+      }
+    },
+    "Double tap to toggle completion": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para cambiar el estado de finalización"
+          }
+        }
+      }
+    },
+    "Double tap to view details": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para ver los detalles"
+          }
+        }
+      }
+    },
+    "Double tap to view event options": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para ver las opciones del evento"
+          }
+        }
+      }
+    },
+    "Double-tap to edit": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para editar"
+          }
+        }
+      }
+    },
+    "Double-tap to grant permission": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para conceder permiso"
+          }
+        }
+      }
+    },
+    "Double-tap to view details": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos veces para ver los detalles"
+          }
+        }
+      }
+    },
+    "Due Date": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de vencimiento"
+          }
+        }
+      }
+    },
+    "Due Time": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora de vencimiento"
+          }
+        }
+      }
+    },
+    "Due Today": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vence hoy"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración"
+          }
+        }
+      }
+    },
+    "e.g., \"Drink water\", \"Take a break\"": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "p. ej., \"Tomar agua\", \"Descansar\""
+          }
+        }
+      }
+    },
+    "Edit Configuration": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar configuración"
+          }
+        }
+      }
+    },
+    "Edit list": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar lista"
+          }
+        }
+      }
+    },
+    "Edit List": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar lista"
+          }
+        }
+      }
+    },
+    "Edit note": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar nota"
+          }
+        }
+      }
+    },
+    "Edit Note": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar nota"
+          }
+        }
+      }
+    },
+    "Edit Subtask": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar subtarea"
+          }
+        }
+      }
+    },
+    "Edit Task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar tarea"
+          }
+        }
+      }
+    },
+    "Eligible tasks (with date, time, and duration) are auto-synced to a dedicated Lazyflow calendar. Changes made in Apple Calendar sync back to your tasks.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las tareas con fecha, hora y duración se sincronizan automáticamente con un calendario exclusivo de Lazyflow. Los cambios en el Calendario de Apple se reflejan en tus tareas."
+          }
+        }
+      }
+    },
+    "Empty": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vacío"
+          }
+        }
+      }
+    },
+    "Enable": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar"
+          }
+        }
+      }
+    },
+    "Enable Calendar Access": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar acceso al calendario"
+          }
+        }
+      }
+    },
+    "Enable calendar access to view your events and schedule tasks as time blocks.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa el acceso al calendario para ver tus eventos y programar tareas en bloques de tiempo."
+          }
+        }
+      }
+    },
+    "Enable iCloud Sync": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar sincronización con iCloud"
+          }
+        }
+      }
+    },
+    "Enable iCloud sync to access your tasks on all your Apple devices. You can change this later in Settings.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa la sincronización con iCloud para acceder a tus tareas en todos tus dispositivos Apple. Puedes cambiarlo después en Configuración."
+          }
+        }
+      }
+    },
+    "Enable notifications in Settings to receive task reminders. Tap Open Settings, then tap Notifications.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa las notificaciones en Configuración para recibir recordatorios. Toca Abrir configuración y luego Notificaciones."
+          }
+        }
+      }
+    },
+    "Enable to sync tasks across your Apple devices.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa esta opción para sincronizar tareas entre tus dispositivos Apple."
+          }
+        }
+      }
+    },
+    "End Date": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de término"
+          }
+        }
+      }
+    },
+    "End Time": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora de término"
+          }
+        }
+      }
+    },
+    "Endpoint URL": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL del servidor"
+          }
+        }
+      }
+    },
+    "Ends on": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termina el"
+          }
+        }
+      }
+    },
+    "Enter Focus": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar concentración"
+          }
+        }
+      }
+    },
+    "Enter Manually": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingresar manualmente"
+          }
+        }
+      }
+    },
+    "Enter your thought, idea, or task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe tu pensamiento, idea o tarea"
+          }
+        }
+      }
+    },
+    "Est: %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Est.: %@"
+          }
+        }
+      }
+    },
+    "Est. %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Est. %@"
+          }
+        }
+      }
+    },
+    "Estimate Duration": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calcular duración"
+          }
+        }
+      }
+    },
+    "Estimated Duration": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración estimada"
+          }
+        }
+      }
+    },
+    "Estimated: %@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimado: %@"
+          }
+        }
+      }
+    },
+    "Evening Reminder": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recordatorio nocturno"
+          }
+        }
+      }
+    },
+    "Events show \"Focus Block\" instead of task title": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los eventos muestran \"Bloque de concentración\" en vez del título de la tarea"
+          }
+        }
+      }
+    },
+    "Events you consistently skip will be hidden by default. You can always reveal them.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los eventos que omites con frecuencia se ocultarán de forma predeterminada. Siempre podrás volver a mostrarlos."
+          }
+        }
+      }
+    },
+    "Every": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada"
+          }
+        }
+      }
+    },
+    "Every %lld day%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Every %1$lld day%2$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %1$lld día%2$@"
+          }
+        }
+      }
+    },
+    "External": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Externo"
+          }
+        }
+      }
+    },
+    "Extract": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extraer"
+          }
+        }
+      }
+    },
+    "Extract Again": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a extraer"
+          }
+        }
+      }
+    },
+    "Extract tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extraer tareas"
+          }
+        }
+      }
+    },
+    "Extract Tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extraer tareas"
+          }
+        }
+      }
+    },
+    "Extract tasks again": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a extraer tareas"
+          }
+        }
+      }
+    },
+    "Feature Flags": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones experimentales"
+          }
+        }
+      }
+    },
+    "Filters": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtros"
+          }
+        }
+      }
+    },
+    "Focus": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concentración"
+          }
+        }
+      }
+    },
+    "Focus Mode": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo concentración"
+          }
+        }
+      }
+    },
+    "FREE": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRATIS"
+          }
+        }
+      }
+    },
+    "Frequency": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frecuencia"
+          }
+        }
+      }
+    },
+    "From": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde"
+          }
+        }
+      }
+    },
+    "From Event": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde evento"
+          }
+        }
+      }
+    },
+    "From your note:": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De tu nota:"
+          }
+        }
+      }
+    },
+    "Generate a new AI-powered briefing": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generar un nuevo resumen matutino con IA"
+          }
+        }
+      }
+    },
+    "Generate a new AI-powered summary": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generar un nuevo resumen con IA"
+          }
+        }
+      }
+    },
+    "Generating your summary...": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generando tu resumen…"
+          }
+        }
+      }
+    },
+    "Get a notification and prompt card to review your day. Access your summary anytime from More > Daily Summary.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recibe una notificación y una tarjeta para revisar tu día. Consulta el resumen cuando quieras en Más > Resumen diario."
+          }
+        }
+      }
+    },
+    "Get a prompt card on Today and optional notification to view your morning briefing. Access it anytime from More > Morning Briefing.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recibe una tarjeta en Hoy y una notificación opcional para consultar tu resumen matutino. Accede cuando quieras en Más > Resumen matutino."
+          }
+        }
+      }
+    },
+    "Get Started": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comenzar"
+          }
+        }
+      }
+    },
+    "Get Today's Tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consultar tareas de hoy"
+          }
+        }
+      }
+    },
+    "Good Morning": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buenos días"
+          }
+        }
+      }
+    },
+    "Grant calendar access in Settings to\nreview events and plan your day.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concede acceso al calendario en Configuración para\nrevisar eventos y planificar tu día."
+          }
+        }
+      }
+    },
+    "Great focus!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Excelente concentración!"
+          }
+        }
+      }
+    },
+    "Great!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Excelente!"
+          }
+        }
+      }
+    },
+    "Haptic Feedback": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta háptica"
+          }
+        }
+      }
+    },
+    "Hide %lld usually skipped": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ocultar %lld que sueles omitir"
+          }
+        }
+      }
+    },
+    "High": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alta"
+          }
+        }
+      }
+    },
+    "History": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial"
+          }
+        }
+      }
+    },
+    "History: View completed tasks": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial: consulta las tareas completadas"
+          }
+        }
+      }
+    },
+    "hour%@": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hora%@"
+          }
+        }
+      }
+    },
+    "Hours": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horas"
+          }
+        }
+      }
+    },
+    "iCloud": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        }
+      }
+    },
+    "iCloud Sync": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronización con iCloud"
+          }
+        }
+      }
+    },
+    "Icon": {},
+    "Icon %@": {},
+    "In iCloud": {},
+    "In progress": {},
+    "Individual Conflicts": {},
+    "Info": {},
+    "Insights": {},
+    "Jot down a thought, idea, or task...": {},
+    "Keep Event": {},
+    "Later": {},
+    "Lazyflow": {},
+    "Lazyflow helps engineers manage their tasks and time by seamlessly integrating todo lists with your calendar. See what's due, when you're free, and plan your day with ease.": {},
+    "Let's Go!": {},
+    "Life %lld%%": {},
+    "List": {},
+    "List Name": {},
+    "Lists": {},
+    "Lists your tasks for today": {},
+    "Lists: Organize your tasks": {},
+    "Live Activity": {},
+    "Loading your calendar...": {},
+    "Local + iCloud · All devices": {},
+    "Local data only": {},
+    "Local only · iCloud backup kept": {},
+    "Low": {},
+    "Manage categories": {},
+    "Mark %@ complete": {},
+    "Mark %@ incomplete": {},
+    "Mark complete": {},
+    "Mark Complete": {},
+    "Mark incomplete": {},
+    "Mark Incomplete": {},
+    "Mark subtask complete": {},
+    "Mark subtask incomplete": {},
+    "Marks task as done": {},
+    "Marks your highest priority task as complete": {},
+    "Me": {},
+    "Medium": {},
+    "Milestone reached!": {},
+    "Model": {},
+    "Model Details": {},
+    "Model ID": {},
+    "Model Name": {},
+    "More": {},
+    "More options": {},
+    "Morning Briefing": {},
+    "Morning Briefing: Yesterday's recap and today's plan": {},
+    "Morning Reminder": {},
+    "Move %@ down": {},
+    "Move %@ up": {},
+    "Move to Today": {},
+    "My Lists": {},
+    "Name": {},
+    "Navigate": {},
+    "New List": {},
+    "New note": {},
+    "New Task": {},
+    "Next Up": {},
+    "Next up: %@": {},
+    "Next Week": {},
+    "Next: %@": {},
+    "No activity in %lld+ days": {},
+    "No AI data yet": {},
+    "No alternative suggestions right now": {},
+    "No custom categories": {},
+    "No custom categories yet": {},
+    "No custom lists yet": {},
+    "No List": {},
+    "No meetings today": {},
+    "No new calendar events to review.\nAll events are already linked to tasks.": {},
+    "No quick notes yet": {},
+    "No Results": {},
+    "No subtasks yet": {},
+    "No tasks completed today": {},
+    "No tasks match \"%@\"": {},
+    "No tasks to complete today!": {},
+    "None": {},
+    "Not now": {},
+    "Not Now": {},
+    "Note: %@": {},
+    "Notes": {},
+    "Notes (optional)": {},
+    "Notification Settings": {},
+    "Notifications": {},
+    "Notifications Disabled": {},
+    "Notifications Enabled": {},
+    "Offline · Changes will sync when online": {},
+    "OK": {},
+    "Ollama runs locally on your Mac. Your data stays on your local network.": {},
+    "On days": {},
+    "On Task Completion": {},
+    "On This Device": {},
+    "Open Settings": {},
+    "Open Task Details": {},
+    "Opens a quick note for capturing thoughts. Drag to reposition.": {},
+    "Opens task details": {},
+    "Other Options": {},
+    "Over estimate": {},
+    "Overdue": {},
+    "Overdue — consider finishing today": {},
+    "OVERRIDE": {},
+    "Overrides are stored locally and persist across app launches. They do not affect other devices.": {},
+    "Page %lld of %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Page %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Pause": {},
+    "Pause timer": {},
+    "Pause Working": {},
+    "Percentage of AI suggestions used as-is": {},
+    "Period": {},
+    "Plan Your Day": {},
+    "Please restart the app to enable iCloud sync.": {},
+    "Preparing your morning briefing...": {},
+    "Preview": {},
+    "Priority": {},
+    "Privacy Policy": {},
+    "Processed": {},
+    "Productivity Tip": {},
+    "Promote": {},
+    "Promote to Task": {},
+    "Proposed Changes": {},
+    "Provider:": {},
+    "Push to Tomorrow": {},
+    "Quick Actions": {},
+    "Quick Capture": {},
+    "Quick Note": {},
+    "Quick Notes": {},
+    "Quick Options": {},
+    "Re-downloads from iCloud": {},
+    "Re-sync": {},
+    "Re-sync from iCloud": {},
+    "Re-sync from iCloud?": {},
+    "Ready to start your day!": {},
+    "Recalculate morning briefing data": {},
+    "Recalculate today's productivity stats": {},
+    "Recent task: %@": {},
+    "Recent Tasks": {},
+    "Recommended": {},
+    "Refresh briefing": {},
+    "Refresh summary": {},
+    "Regenerate AI briefing": {},
+    "Regenerate AI recap": {},
+    "Remind at": {},
+    "Reminder": {},
+    "Reminder Time": {},
+    "Reminders only during these hours": {},
+    "Reminders will be evenly distributed during active hours": {},
+    "Remove": {},
+    "Remove %@": {},
+    "Remove Date": {},
+    "Remove Provider": {},
+    "Removes all local data": {},
+    "Repeat": {},
+    "Repeat Interval": {},
+    "Repeat this task": {},
+    "Reset": {},
+    "Reset All Flags?": {},
+    "Reset All to Defaults": {},
+    "Reset Event Preferences": {},
+    "Reset Event Preferences?": {},
+    "Resolve": {},
+    "Resolve All Conflicts": {},
+    "Resolve Conflict": {},
+    "Restart Required": {},
+    "Resume": {},
+    "Resume focusing on %@": {},
+    "Resume working": {},
+    "Review calendar events and add tasks": {},
+    "Review Changes": {},
+    "Save": {},
+    "Schedule": {},
+    "Schedule Conflicts": {},
+    "Schedule Time Block": {},
+    "Schedule to Calendar": {},
+    "Search": {},
+    "Search completed tasks...": {},
+    "Search history": {},
+    "Search models": {},
+    "Search tasks...": {},
+    "See All": {},
+    "See your productivity stats for today": {},
+    "Select": {},
+    "Select All": {},
+    "Select Date": {},
+    "Select List": {},
+    "Select Model": {},
+    "Selected color": {},
+    "Set Due Date": {},
+    "Set Reminder": {},
+    "Set specific times": {},
+    "Set Up": {},
+    "Setting up your day...": {},
+    "Settings": {},
+    "Settings: Customize your experience": {},
+    "Show %lld usually skipped": {},
+    "Show AI suggestions when creating tasks": {},
+    "Show Completed Tasks": {},
+    "Show Free Models Only": {},
+    "Show Prompt After": {},
+    "Show Prompt on Today": {},
+    "Shows task progress on Lock Screen and Dynamic Island (iPhone 14+)": {},
+    "Sign in to iCloud in Settings to enable sync": {},
+    "Skip": {},
+    "Skip — Needs more focus": {},
+    "Skip — Not relevant": {},
+    "Skip — Wrong time": {},
+    "Skip onboarding and start using the app": {},
+    "Smart Lists": {},
+    "Smart Reschedule": {},
+    "Snooze 1 Hour": {},
+    "Snooze for later or skip to see a different suggestion": {},
+    "Snooze or skip suggestion": {},
+    "Snooze to Evening (6 PM)": {},
+    "Snooze to Tomorrow (9 AM)": {},
+    "Someday": {},
+    "Start": {},
+    "Start My Day": {},
+    "Start Time": {},
+    "Start working": {},
+    "Start Working": {},
+    "Start Your Day": {},
+    "Start your streak today!": {},
+    "Stop working": {},
+    "Storage": {},
+    "Streak": {},
+    "Subtask": {},
+    "Subtask suggestions are not available for subtasks": {},
+    "Subtask title": {},
+    "Subtasks": {},
+    "Suggest Priority": {},
+    "Suggested for you": {},
+    "Suggested Subtasks": {},
+    "Swipe left on a model for more details": {},
+    "Switch Task": {},
+    "Sync disabled": {},
+    "Sync is disabled. Data in iCloud will NOT be deleted unless you use \"Delete iCloud Data\".": {},
+    "Sync tasks and calendar events. Get notified for deadlines and daily briefings.": {},
+    "Sync with iCloud?": {},
+    "Synced · %@": {},
+    "Syncing...": {},
+    "System": {},
+    "System Categories": {},
+    "System categories cannot be modified or deleted.": {},
+    "Take a Break": {},
+    "Take Pomodoro Break": {},
+    "Tap + to create one": {},
+    "Tap Apply on suggestions you want to use": {},
+    "Tap the + button to capture a thought": {},
+    "Tap the download icon to fetch available models from the server.": {},
+    "Tap to edit, swipe to delete, or drag to reorder.": {},
+    "Target: 60% Work / 40% Life": {},
+    "task": {},
+    "Task": {},
+    "Task completed": {},
+    "Task Details": {},
+    "Task Preview": {},
+    "Task title": {},
+    "Task Title": {},
+    "tasks": {},
+    "Tasks": {},
+    "Tasks in this list will be moved to Inbox.": {},
+    "Tasks stored locally only": {},
+    "Tasks sync automatically when you make changes.": {},
+    "Tasks will be moved to Inbox when you delete this list.": {},
+    "Terms of Service": {},
+    "Test Anyway": {},
+    "Test Connection": {},
+    "Theme": {},
+    "These permissions are optional.": {},
+    "This note will be permanently deleted.": {},
+    "This Week": {},
+    "This will clear all learned event preferences. The app will need to re-learn which events you typically skip or select.": {},
+    "This will clear local data and re-download from iCloud. Your data is safe in the cloud.": {},
+    "This will delete all your data stored in iCloud. Local data on this device will not be affected. Other devices will lose their synced data.": {},
+    "This will permanently delete all data from this device. This cannot be undone.": {},
+    "This will permanently delete all tasks and lists from this device. This cannot be undone.": {},
+    "This will replace local data with data from iCloud. Any unsynced local changes will be lost.": {},
+    "This will send a test request to %@. Your task data may be sent to external servers.": {},
+    "Time": {},
+    "Time %lld": {},
+    "Time Block Preview": {},
+    "Time Period": {},
+    "Time Spent": {},
+    "Time Worked": {},
+    "Timer mode: %@": {},
+    "Timer: %@": {},
+    "Times": {},
+    "times per day": {},
+    "Title": {},
+    "To": {},
+    "Today": {},
+    "Today's Plan": {},
+    "Today's Priorities": {},
+    "Today's Schedule": {},
+    "Today's Tasks": {},
+    "Tomorrow": {},
+    "Tomorrow's priorities:": {},
+    "Track Today's Progress": {},
+    "Try Again": {},
+    "Try searching for": {},
+    "Un-apply suggestion": {},
+    "Undo": {},
+    "Unprocessed": {},
+    "Upcoming": {},
+    "Urgent": {},
+    "Use AI to extract tasks from this note": {},
+    "Usually skipped": {},
+    "Version": {},
+    "Version %@ (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Version %1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "View": {},
+    "View Daily Summary": {},
+    "vs last %@": {},
+    "Week": {},
+    "What do these metrics mean?": {},
+    "What do you need to do?": {},
+    "Work %lld%%": {},
+    "Work Interval: %lld min": {},
+    "Yesterday": {},
+    "You": {},
+    "You have %lld task%@ planned for today": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "You have %1$lld task%2$@ planned for today"
+          }
+        }
+      }
+    },
+    "You have %lld task%@ today:\n%@%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "You have %1$lld task%2$@ today:\n%3$@%4$@"
+          }
+        }
+      }
+    },
+    "You have no tasks for today. Enjoy your free time!": {},
+    "You're All Set!": {},
+    "Your note has been processed": {},
+    "Your task data will be sent to external servers when using this provider.": {}
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
