@@ -6515,6 +6515,336 @@
           }
         }
       }
+    },
+    "...and %lld more": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "...y %lld más"
+          }
+        }
+      }
+    },
+    "\n...and %lld more": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\n...y %lld más"
+          }
+        }
+      }
+    },
+    "Welcome to Lazyflow": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te damos la bienvenida a Lazyflow"
+          }
+        }
+      }
+    },
+    "Your calendar-first task manager that helps you get things done.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu gestor de tareas integrado con el calendario para ayudarte a completar tus pendientes."
+          }
+        }
+      }
+    },
+    "Calendar Integration": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integración con el calendario"
+          }
+        }
+      }
+    },
+    "Seamlessly schedule tasks as time blocks on your calendar. See your tasks alongside meetings.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Programa tareas en bloques de tiempo y consulta tus pendientes junto con tus reuniones."
+          }
+        }
+      }
+    },
+    "AI-Powered Suggestions": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias con IA"
+          }
+        }
+      }
+    },
+    "Get smart recommendations on what to do next based on your priorities and schedule.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recibe recomendaciones sobre qué hacer a continuación, según tus prioridades y horarios."
+          }
+        }
+      }
+    },
+    "Calendar Access": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso al calendario"
+          }
+        }
+      }
+    },
+    "Sync tasks with your calendar": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincroniza las tareas con tu calendario"
+          }
+        }
+      }
+    },
+    "Alerts for deadlines and daily briefings": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de vencimientos y resúmenes diarios"
+          }
+        }
+      }
+    },
+    "Granted": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concedido"
+          }
+        }
+      }
+    },
+    "Not set up": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin configurar"
+          }
+        }
+      }
+    },
+    "Incredible! %lld days strong. You're unstoppable!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Increíble! Llevas %lld días de constancia. ¡Sigue así!"
+          }
+        }
+      }
+    },
+    "Two weeks of consistency! Your dedication is inspiring.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Dos semanas de constancia! Tu dedicación es admirable."
+          }
+        }
+      }
+    },
+    "A full week streak! You're building great habits.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Una semana completa! Estás formando buenos hábitos."
+          }
+        }
+      }
+    },
+    "Keep the momentum going! %lld days and counting.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Mantén el ritmo! Ya llevas %lld días."
+          }
+        }
+      }
+    },
+    "Great start! Every journey begins with a single step.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Buen comienzo! Todo empieza con un primer paso."
+          }
+        }
+      }
+    },
+    "Excellent productivity today! Well done.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Excelente productividad hoy! Bien hecho."
+          }
+        }
+      }
+    },
+    "Solid progress! Keep up the good work.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Buen avance! Sigue así."
+          }
+        }
+      }
+    },
+    "Every completed task counts. Tomorrow is a fresh start!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada tarea completada cuenta. ¡Mañana es un nuevo comienzo!"
+          }
+        }
+      }
+    },
+    "Ready to tackle some tasks? You've got this!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Listo para resolver algunos pendientes? ¡Tú puedes!"
+          }
+        }
+      }
+    },
+    "Good morning! Yesterday you completed %lld tasks. Let's build on that momentum today.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Buenos días! Ayer completaste %lld tareas. Sigamos con ese ritmo."
+          }
+        }
+      }
+    },
+    "Good morning! You have %lld tasks ready for today.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Buenos días! Tienes %lld tareas preparadas para hoy."
+          }
+        }
+      }
+    },
+    "Good morning! Today is a fresh start. Let's make it count.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Buenos días! Hoy es un nuevo comienzo. Aprovechémoslo."
+          }
+        }
+      }
+    },
+    "Focus on your %lld high-priority tasks first.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concéntrate primero en tus %lld tareas de alta prioridad."
+          }
+        }
+      }
+    },
+    "Start by clearing your %lld overdue tasks.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comienza por resolver tus %lld tareas vencidas."
+          }
+        }
+      }
+    },
+    "Plan your day by adding some tasks to tackle.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planifica tu día agregando algunas tareas pendientes."
+          }
+        }
+      }
+    },
+    "You have %lld tasks lined up for today.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tienes %lld tareas previstas para hoy."
+          }
+        }
+      }
+    },
+    "Amazing %lld-day streak! Keep the momentum going!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Increíble racha de %lld días! Mantén el ritmo."
+          }
+        }
+      }
+    },
+    "%lld days strong! You're building great habits.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡%lld días de constancia! Estás formando buenos hábitos."
+          }
+        }
+      }
+    },
+    "Great week so far! You've got this.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Vas muy bien esta semana! Tú puedes."
+          }
+        }
+      }
+    },
+    "Every day is a chance to be productive. Let's make today count!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada día es una oportunidad para ser productivo. ¡Aprovecha el de hoy!"
+          }
+        }
+      }
     }
   },
   "version": "1.0"
