@@ -63,10 +63,10 @@ struct WidgetTask: Identifiable {
 
     var priorityName: String {
         switch priority {
-        case 4: return "Urgent"
-        case 3: return "High"
-        case 2: return "Medium"
-        case 1: return "Low"
+        case 4: return String(localized: "Urgent")
+        case 3: return String(localized: "High")
+        case 2: return String(localized: "Medium")
+        case 1: return String(localized: "Low")
         default: return ""
         }
     }
