@@ -64,7 +64,7 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
     /// Internal method to actually schedule the notification
     private func scheduleNotification(taskID: UUID, title: String, reminderDate: Date) async {
         let content = UNMutableNotificationContent()
-        content.title = "Task Reminder"
+        content.title = String(localized: "Task Reminder")
         content.body = title
         content.sound = .default
         content.badge = 1
@@ -144,8 +144,8 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
     /// Internal method to schedule the before notification
     private func scheduleBeforeNotification(taskID: UUID, title: String, minutesBefore: Int, reminderDate: Date) async {
         let content = UNMutableNotificationContent()
-        content.title = "Upcoming Task"
-        content.body = "\(title) starts in \(minutesBefore) minutes"
+        content.title = String(localized: "Upcoming Task")
+        content.body = String(localized: "\(title) starts in \(minutesBefore) minutes")
         content.sound = .default
         content.userInfo = ["taskID": taskID.uuidString]
         content.categoryIdentifier = "TASK_UPCOMING"
@@ -276,12 +276,12 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
         switch rule.frequency {
         case .hourly:
             let hours = rule.hourInterval ?? 2
-            return hours == 1 ? "Hourly Reminder" : "Every \(hours) Hours"
+            return hours == 1 ? String(localized: "Hourly Reminder") : String(localized: "Every \(hours) Hours")
         case .timesPerDay:
             let count = rule.timesPerDay ?? 3
-            return "Daily Reminder (\(count)x/day)"
+            return String(localized: "Daily Reminder (\(count)x/day)")
         default:
-            return "Task Reminder"
+            return String(localized: "Task Reminder")
         }
     }
 
@@ -382,8 +382,8 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
 
     private func scheduleDailySummaryNotification(hour: Int, minute: Int) async {
         let content = UNMutableNotificationContent()
-        content.title = "Daily Summary Ready"
-        content.body = "See how productive you were today!"
+        content.title = String(localized: "Daily Summary Ready")
+        content.body = String(localized: "See how productive you were today!")
         content.sound = .default
         content.categoryIdentifier = "DAILY_SUMMARY"
 
@@ -442,8 +442,8 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
 
     private func scheduleMorningBriefingNotification(hour: Int, minute: Int) async {
         let content = UNMutableNotificationContent()
-        content.title = "Good Morning!"
-        content.body = "Your daily briefing is ready. See what's planned for today."
+        content.title = String(localized: "Good Morning!")
+        content.body = String(localized: "Your daily briefing is ready. See what's planned for today.")
         content.sound = .default
         content.categoryIdentifier = "MORNING_BRIEFING"
 
@@ -494,13 +494,13 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
     func registerNotificationCategories() {
         let completeAction = UNNotificationAction(
             identifier: "COMPLETE_ACTION",
-            title: "Mark Complete",
+            title: String(localized: "Mark Complete"),
             options: [.authenticationRequired]
         )
 
         let snoozeAction = UNNotificationAction(
             identifier: "SNOOZE_ACTION",
-            title: "Snooze (1 hour)",
+            title: String(localized: "Snooze (1 hour)"),
             options: []
         )
 
@@ -520,7 +520,7 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
 
         let viewSummaryAction = UNNotificationAction(
             identifier: "VIEW_SUMMARY_ACTION",
-            title: "View Summary",
+            title: String(localized: "View Summary"),
             options: [.foreground]
         )
 
@@ -533,7 +533,7 @@ final class NotificationService: @unchecked Sendable, NotificationServiceProtoco
 
         let viewBriefingAction = UNNotificationAction(
             identifier: "VIEW_BRIEFING_ACTION",
-            title: "Start My Day",
+            title: String(localized: "Start My Day"),
             options: [.foreground]
         )
 
