@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		E5A100000000000000000008 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000007 /* InfoPlist.xcstrings */; };
 		E5A100000000000000000006 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000005 /* Localizable.xcstrings */; };
 		E5A100000000000000000004 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000003 /* Localizable.xcstrings */; };
 		E5A100000000000000000002 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000001 /* AppShortcuts.xcstrings */; };
@@ -311,6 +312,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		E5A100000000000000000007 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		E5A100000000000000000005 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = LazyflowWatch/Resources/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
 		E5A100000000000000000003 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = LazyflowWidget/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
 		E5A100000000000000000001 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
@@ -975,6 +977,7 @@
 				9C2C6D7CF3D5DE85D39BCFD9 /* LaunchScreen.storyboard */,
 				FA1F8425DBDB22992BB177EA /* Localizable.xcstrings */,
 				E5A100000000000000000001 /* AppShortcuts.xcstrings */,
+				E5A100000000000000000007 /* InfoPlist.xcstrings */,
 			);
 			name = Resources;
 			path = Lazyflow/Resources;
@@ -1343,6 +1346,7 @@
 				5E2CDE489A38DDAB96C565B9 /* LaunchScreen.storyboard in Resources */,
 				6C8A1D0868D4A8C79FAB1532 /* Localizable.xcstrings in Resources */,
 				E5A100000000000000000002 /* AppShortcuts.xcstrings in Resources */,
+				E5A100000000000000000008 /* InfoPlist.xcstrings in Resources */,
 				6107F71C252CA942D9D34DA2 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
