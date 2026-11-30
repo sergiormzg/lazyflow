@@ -1,0 +1,321 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Add a task in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Add a task in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Agrega una tarea en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Create a task in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Create a task in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Crea una tarea en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "New task in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "New task in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Nueva tarea en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Add task to ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Add task to ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Agrega tarea a ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Add to ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Add to ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Agrega a ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Complete task in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Complete task in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Completa la tarea en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Mark done in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Mark done in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Marca como terminada en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Finish task in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Finish task in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Termina la tarea en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Done in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Done in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Tarea terminada en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Check off in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Check off in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Marca como completada en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "What's on my agenda in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "What's on my agenda in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Qué tengo en mi agenda de ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Show tasks in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Show tasks in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Muestra mis tareas en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "What do I have in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "What do I have in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Qué tengo pendiente en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Today in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "Today in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Qué tengo hoy en ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "My tasks in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "new",
+            "values": [
+              "My tasks in ${applicationName}"
+            ]
+          }
+        },
+        "es-MX": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Mis tareas en ${applicationName}"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version": "1.1"
+}
