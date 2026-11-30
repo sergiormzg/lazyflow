@@ -62,6 +62,16 @@
         }
       }
     },
+    "%@ starts in %lld minutes": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ comienza en %2$lld minutos"
+          }
+        }
+      }
+    },
     "%@, %@": {
       "localizations": {
         "en": {
@@ -2006,12 +2016,32 @@
         }
       }
     },
+    "Daily Reminder (%lldx/day)": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recordatorio diario (%lld veces al día)"
+          }
+        }
+      }
+    },
     "Daily Summary": {
       "localizations": {
         "es-MX": {
           "stringUnit": {
             "state": "translated",
             "value": "Resumen diario"
+          }
+        }
+      }
+    },
+    "Daily Summary Ready": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu resumen diario está listo"
           }
         }
       }
@@ -2792,6 +2822,16 @@
         }
       }
     },
+    "Every %lld Hours": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld horas"
+          }
+        }
+      }
+    },
     "External": {
       "localizations": {
         "es-MX": {
@@ -3022,6 +3062,16 @@
         }
       }
     },
+    "Good Morning!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Buenos días!"
+          }
+        }
+      }
+    },
     "Grant calendar access in Settings to\nreview events and plan your day.": {
       "localizations": {
         "es-MX": {
@@ -3108,6 +3158,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "hora%@"
+          }
+        }
+      }
+    },
+    "Hourly Reminder": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recordatorio cada hora"
           }
         }
       }
@@ -4928,6 +4988,16 @@
         }
       }
     },
+    "See how productive you were today!": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Consulta qué tan productivo fue tu día!"
+          }
+        }
+      }
+    },
     "See your productivity stats for today": {
       "localizations": {
         "es-MX": {
@@ -5214,6 +5284,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reprogramación inteligente"
+          }
+        }
+      }
+    },
+    "Snooze (1 hour)": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posponer (1 hora)"
           }
         }
       }
@@ -5684,6 +5764,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vista previa de tarea"
+          }
+        }
+      }
+    },
+    "Task Reminder": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recordatorio de tarea"
           }
         }
       }
@@ -6168,6 +6258,16 @@
         }
       }
     },
+    "Upcoming Task": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima tarea"
+          }
+        }
+      }
+    },
     "Urgent": {
       "localizations": {
         "es-MX": {
@@ -6240,6 +6340,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ver resumen diario"
+          }
+        }
+      }
+    },
+    "View Summary": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver resumen"
           }
         }
       }
@@ -6372,6 +6482,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "¡Todo listo!"
+          }
+        }
+      }
+    },
+    "Your daily briefing is ready. See what's planned for today.": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu resumen matutino está listo. Consulta lo que tienes planeado para hoy."
           }
         }
       }
