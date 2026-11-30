@@ -1,0 +1,26 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCalendarsFullAccessUsageDescription": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lazyflow necesita acceso al calendario para programar tareas en bloques de tiempo y mostrar tus eventos junto con tus tareas."
+          }
+        }
+      }
+    },
+    "NSSiriUsageDescription": {
+      "localizations": {
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lazyflow usa Siri para crear tareas y consultar tu agenda."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
