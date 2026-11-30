@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		E5A100000000000000000006 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000005 /* Localizable.xcstrings */; };
+		E5A100000000000000000004 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000003 /* Localizable.xcstrings */; };
 		E5A100000000000000000002 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000001 /* AppShortcuts.xcstrings */; };
 		00FCF99113DE7C7D45EE56E3 /* ConflictDetectionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79878ECB4B8D1E2274BF2E3E /* ConflictDetectionServiceTests.swift */; };
 		024ADEF4AE5E82F3784D9B4F /* EntityExtractionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD65693F4EF160953694DF5 /* EntityExtractionServiceTests.swift */; };
@@ -309,6 +311,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		E5A100000000000000000005 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = LazyflowWatch/Resources/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
+		E5A100000000000000000003 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = LazyflowWidget/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
 		E5A100000000000000000001 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		002395269F0E8026C0A2A79D /* DynamicIslandView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DynamicIslandView.swift; sourceTree = "<group>"; };
 		014D6195F06BFAE0D60A9ECC /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
@@ -1348,6 +1352,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				C20DC9A45258813472213101 /* Assets.xcassets in Resources */,
+				E5A100000000000000000006 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1356,6 +1361,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5C8B310FDC4166428B8F113F /* Assets.xcassets in Resources */,
+				E5A100000000000000000004 /* Localizable.xcstrings in Resources */,
 				91615FCD1412C22855B3E726 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
